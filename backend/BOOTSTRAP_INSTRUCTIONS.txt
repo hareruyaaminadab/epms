@@ -1,0 +1,21 @@
+Bootstrap admin user (required for login)
+
+1) Import database schema:
+   - Use backend/epms.sql in MySQL Workbench or phpMyAdmin.
+
+2) Create a MySQL admin user credential by letting the backend bootstrap:
+   - Create a real .env file in the backend folder.
+
+   In c:/Users/kivum/Desktop/hareruya/backend/.env add:
+
+   BOOTSTRAP_USERNAME=admin
+   BOOTSTRAP_PASSWORD=admin123
+
+   (SESSION_SECRET and DB_* also must exist; you can copy from .env.example)
+
+3) Restart backend.
+
+Login test credentials:
+- username: admin
+- password: admin123
+
